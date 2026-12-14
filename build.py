@@ -21,7 +21,7 @@ copy = {
 ]),
 ("계정 및 데이터 삭제", [
 ("앱에서 요청", "계정 기능이 있는 버전에서는 KeyWagl → 모든 설정 → 계정에서 계정 삭제를 선택하세요. 연결 계정은 Apple 또는 Google로 다시 인증해야 할 수 있습니다."),
-("웹에서 요청", "앱을 사용할 수 없거나 설치별 데이터만 삭제하려면 아래 이메일에 ‘KeyWagl 삭제 요청’이라고 적어 보내 주세요. 연결 계정 또는 게스트 여부, Android 또는 iPhone, 답변을 받을 주소를 알려 주세요. 계정을 안전하게 찾을 수 있도록 필요한 경우 추가 확인을 요청합니다. 비밀번호, 인증 코드, 카드번호, 메시지 또는 녹음은 보내지 마세요."),
+("웹에서 요청", "앱을 사용할 수 없거나 계정을 유지한 채 데이터 일부 또는 전체의 삭제를 요청하려면 아래 이메일에 ‘KeyWagl 삭제 요청’이라고 적어 보내 주세요. 연결 계정 또는 게스트 여부, Android 또는 iPhone, 답변을 받을 주소를 알려 주세요. 계정을 안전하게 찾을 수 있도록 필요한 경우 추가 확인을 요청합니다. 비밀번호, 인증 코드, 카드번호, 메시지 또는 녹음은 보내지 마세요."),
 ("삭제 범위", "확인 후 삭제 가능한 KeyWagl 계정, 세션, 사용량 및 연결 정보를 삭제하고 결과를 안내합니다. Google Cloud 요청 로그는 30일 보존 설정을 따릅니다. 법률·거래 정산·부정 사용 방지에 필요한 기록, 스토어 구매 기록 및 처리업체가 자체 보존 정책에 따라 유지하는 정보에는 별도 제한이 있을 수 있습니다. 설치 ID를 확인할 수 없는 경우 과거 게스트 기록이 특정되지 않을 수 있습니다."),
 ("구독 취소와 기기 사본", "계정 삭제는 유료 구독을 자동 취소하지 않습니다. App Store 또는 Google Play의 구독 관리 화면에서 별도로 취소하세요. 기기에 남은 임시 음성은 앱에서 지우거나 기기의 앱 데이터 삭제 기능을 사용하세요.")
 ])],
@@ -41,7 +41,7 @@ copy = {
 ]),
 ("Account and data deletion", [
 ("Request in the app", "In versions with account features, go to KeyWagl → All Settings → Account and choose the account deletion option. You may need to authenticate again with Apple or Google for a linked account."),
-("Request on the web", "If you cannot use the app or want to delete data tied to an installation, email us with the subject ‘KeyWagl deletion request’. Tell us whether you used a linked or guest account, whether you use Android or iPhone, and how to contact you. We may ask for information needed to verify your request. Please omit passwords, codes, card numbers, messages and recordings."),
+("Request on the web", "If you cannot use the app or want to request deletion of some or all data while keeping your account, email us with the subject ‘KeyWagl deletion request’. Tell us whether you used a linked or guest account, whether you use Android or iPhone, and how to contact you. We may ask for information needed to verify your request. Please omit passwords, codes, card numbers, messages and recordings."),
 ("What is deleted", "After verification we delete the KeyWagl account data, sessions, usage records and links that we can identify and remove, and tell you the result. Google Cloud request logs follow the 30-day retention setting. Legal, settlement or fraud-prevention records, store purchase records and data held under a processor’s retention policy can be subject to separate limits. We may be unable to identify old guest data if the installation is unavailable."),
 ("Subscriptions and local copies", "Deleting KeyWagl data does not automatically cancel a paid subscription. Cancel it separately in the App Store or Google Play subscription settings. Remove remaining temporary audio in the app or clear its data in device settings.")
 ])],
@@ -61,7 +61,7 @@ copy = {
 ]),
 ("Penghapusan akun dan data", [
 ("Ajukan dari aplikasi", "Pada versi yang memiliki fitur akun, buka KeyWagl → Semua Setelan → Akun, lalu pilih penghapusan akun. Untuk akun terhubung, Anda mungkin perlu melakukan autentikasi ulang dengan Apple atau Google."),
-("Ajukan melalui web", "Jika tidak dapat menggunakan aplikasi atau ingin menghapus data satu instalasi, kirim email dengan subjek ‘KeyWagl deletion request’. Tuliskan apakah Anda memakai akun terhubung atau tamu, apakah perangkat Anda Android atau iPhone, dan cara kami menghubungi Anda. Kami mungkin meminta informasi yang diperlukan untuk memverifikasi permintaan. Jangan kirim kata sandi, kode, nomor kartu, pesan, atau rekaman."),
+("Ajukan melalui web", "Jika tidak dapat menggunakan aplikasi atau ingin meminta penghapusan sebagian atau seluruh data sambil mempertahankan akun, kirim email dengan subjek ‘KeyWagl deletion request’. Tuliskan apakah Anda memakai akun terhubung atau tamu, apakah perangkat Anda Android atau iPhone, dan cara kami menghubungi Anda. Kami mungkin meminta informasi yang diperlukan untuk memverifikasi permintaan. Jangan kirim kata sandi, kode, nomor kartu, pesan, atau rekaman."),
 ("Data yang dihapus", "Setelah verifikasi, kami menghapus data akun, sesi, penggunaan, dan tautan KeyWagl yang dapat diidentifikasi dan dihapus, lalu memberi tahu hasilnya. Log permintaan Google Cloud mengikuti retensi 30 hari. Catatan hukum, penyelesaian transaksi, pencegahan penipuan, catatan pembelian toko, dan data yang disimpan menurut kebijakan penyedia dapat memiliki batas terpisah. Data tamu lama mungkin tidak dapat ditemukan bila instalasi tidak tersedia."),
 ("Langganan dan salinan lokal", "Penghapusan data KeyWagl tidak otomatis membatalkan langganan berbayar. Batalkan secara terpisah melalui setelan langganan App Store atau Google Play. Hapus audio sementara di aplikasi atau bersihkan data aplikasi di setelan perangkat.")
 ])]
